@@ -1,13 +1,10 @@
 # AFFM Admin Room
 
-Standalone futuristic 3D-inspired admin room for the AFFM app ecosystem.
+Halaman pusat aplikasi AFFM: TikSnap, Harianku, dan ClipFlow.
 
-## Features
-- Animated 3D-style orbit with TikSnap, Harianku, and ClipFlow.
-- Central AFFM control core.
-- Pause/resume and restart view controls.
-- Responsive layout for mobile and desktop.
-- Static HTML, CSS, and JavaScript with no external dependencies.
+- Orbit 2D dan kartu yang membuka tiap aplikasi.
+- Tema terang dan gelap, desain kaca.
+- Bisa dipasang sebagai aplikasi (PWA) dan dibuka saat offline.
+- HTML, CSS, dan JavaScript statis. Tidak perlu build.
 
-## Deployment
-Deploy the repository root on Vercel as a static site. No build command is required.
+Halaman ini publik dan tidak punya login.
